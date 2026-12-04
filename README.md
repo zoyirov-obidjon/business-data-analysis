@@ -110,8 +110,7 @@ Data Analytics Portfolio: Python, SQL, Jupyter Notebook, Power BI, and Business 
 - продажи по регионам (East, West, Central): в сегменте Extreme больше всего продаж в восточном регионе (107 ед.), в центральном — 43 ед.;
 - структура продаж по моделям (treemap): в каждом сегменте продажи сосредоточены вокруг нескольких ключевых моделей.
 
-<img width="1409" height="767" alt="sales-dashboard" src="https://github.com/user-attachments/assets/b98fab4b-eb5f-4ec2-b879-e8c08730c9b7" />
-
+<img width="1409" height="767" alt="sales-dashboard" src="./dashboards/sales-dashboard.jpg" />
 (Для открытия файлов `.pbix` необходим Power BI Desktop)
 ⬇️ [Скачать дашборд (.pbix)](./dashboards/27.6%20Finish_Sales%20and%20Marketing%20%28Data%20Only%29.pbix?raw=true)
 
