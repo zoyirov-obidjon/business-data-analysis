@@ -101,8 +101,8 @@ Data Analytics Portfolio: Python, SQL, Jupyter Notebook, Power BI, and Business 
 (Для открытия файлов `.pbix` необходим Power BI Desktop)
 ⬇️ [Скачать дашборд (.pbix)](./dashboards/16%2C7_Zoirov_O_bi_work.pbix?raw=true)
 
-### 3.2. Анализ продаж и маркетинга (Skillbox)
-Файл: `27.6 Finish_Sales and Marketing Skillbox (Data Only).pbix`
+### 3.2. Анализ продаж и маркетинга
+Файл: `27.6 Finish_Sales and Marketing (Data Only).pbix`
 
 Отчёт по продажам производителя Abbas за 2014 год (модель данных: SalesFact, Date, Geo, Product, Manufacturer, Sentiment).
 
@@ -113,7 +113,7 @@ Data Analytics Portfolio: Python, SQL, Jupyter Notebook, Power BI, and Business 
 <img width="1409" height="767" alt="sales-dashboard" src="https://github.com/user-attachments/assets/b98fab4b-eb5f-4ec2-b879-e8c08730c9b7" />
 
 (Для открытия файлов `.pbix` необходим Power BI Desktop)
-⬇️ [Скачать дашборд (.pbix)](./dashboards/27.6%20Finish_Sales%20and%20Marketing%20Skillbox%20%28Data%20Only%29.pbix?raw=true)
+⬇️ [Скачать дашборд (.pbix)](./dashboards/27.6%20Finish_Sales%20and%20Marketing%20%28Data%20Only%29.pbix?raw=true)
 
 ## Контакты
 
