@@ -114,7 +114,7 @@ Data Analytics Portfolio: Python, SQL, Jupyter Notebook, Power BI, and Business 
 (Для открытия файлов `.pbix` необходим Power BI Desktop)
 ⬇️ [Скачать дашборд (.pbix)](./dashboards/27.6%20Finish_Sales%20and%20Marketing%20%28Data%20Only%29.pbix?raw=true)
 (Для открытия файлов `.pbix` необходим Power BI Desktop)
-⬇️ [Скачать дашборд (.pbix)](https://github.com/zoyirov-obidjon/business-data-analysis/raw/refs/heads/main/dashboards/27.6%20Finish_Sales%20and%20Marketing%20%28Data%20Only%29.pbix)
+⬇️ [Скачать дашборд (.pbix)](./dashboards/27%2C6 Finish_Sales and Marketing (Data Only).pbix?raw=true)
 
 ## Контакты
 - GitHub: [zoyirov-obidjon](https://github.com/zoyirov-obidjon)
